@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.env
+
+# Streamlit / IDE
+.streamlit/secrets.toml
+.vscode/
+.idea/
+
+# Runtime outputs & large media
+output/*.mp4
+output/*.avi
+output/*.mov
+output/*.jpg
+output/*.png
+reports/*.pdf
+reports/*.csv
+data/*.mp4
+data/*.avi
+data/*.mov
+!output/.gitkeep
+!reports/.gitkeep
+!data/.gitkeep
+!models/.gitkeep
+!screenshots/.gitkeep
+
+# Optional downloaded/large weights (keep README notes instead if desired)
+*.pt
+*.onnx
+*.engine
